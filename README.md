@@ -10,7 +10,6 @@ I am currently opening a select window for enterprise teams and institutional bu
 *   **Engagement Models:** Fractional Integration Lead or Retained Architectural Support (e.g., 15–20 hours/week)
 *   **Contracting:** B2B / Corp-to-Corp Contracting
 *   **Timeline:** Available immediately for the right project.
-*   **Synchronization:** **100% overlap with US Eastern Time (EST) hours**.
 
 ### 🤝 What I Bring to Your Pod
 I do not just write code; I design fail-closed architectures, eliminate external dependency bloat, and accelerate shipping timelines for enterprise Web3 teams. Whether you are tokenizing real-world assets (RWAs) via Token-2022, standing up agent payment rails, or hardening a backend that must never reach a mainnet RPC without an auditable gatekeeper, let’s talk.
